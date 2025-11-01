@@ -1,0 +1,14 @@
+# File dengan ekstensi tertentu
+*.log
+*.temp
+
+# Folder tertentu
+/node_modules/
+/vendor/
+
+# File tertentu di root
+config.json
+
+# File yang dihasilkan oleh OS
+.DS_Store
+Thumbs.db

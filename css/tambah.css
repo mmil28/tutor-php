@@ -1,0 +1,17 @@
+.tambah-css-note{display:none}
+/*
+ * tambah.css
+ * Styling untuk halaman `tambah.php` (form tambah mahasiswa).
+ *
+ * Penjelasan:
+ * - .form-wrapper membuat tampilan form menyerupai card yang jelas dan fokus.
+ * - Input file diberi lebar penuh; ada kelas .preview untuk menampilkan preview gambar jika diperlukan.
+ * - Semua aturan hanya presentasional; logika upload/validasi tetap di PHP (functions.php).
+ */
+body{font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; margin:20px; background:#f7fafc}
+.form-wrapper{max-width:720px; background:#fff; padding:18px; border-radius:10px; box-shadow:0 6px 20px rgba(2,6,23,.04); margin:auto}
+form ul{list-style:none; padding:0}
+label{display:block; margin-bottom:6px}
+input[type=text], input[type=file]{width:100%; padding:10px; border:1px solid #e6eef8; border-radius:8px}
+button{margin-top:8px; padding:10px 14px; background:#10b981; color:#fff; border:none; border-radius:8px; cursor:pointer}
+img.preview{max-width:140px; margin-top:8px; display:block}

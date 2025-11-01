@@ -1,0 +1,44 @@
+/*
+ * login.css
+ * Styling untuk `login.php`.
+ *
+ * Penjelasan:
+ * - Menggunakan flexbox pada body untuk menempatkan card login di tengah layar.
+ * - .login-card adalah pembungkus form dengan padding, radius, dan bayangan.
+ * - Input dan tombol diberi ukuran, radius, dan fokus yang konsisten untuk UX dan aksesibilitas.
+ * - Hanya mengubah tampilan (presentasi), tidak menyentuh logika autentikasi.
+ */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+    display:flex;
+  flex-direction:column; /* stack heading above the form */
+    align-items:center;
+    justify-content:center;
+  gap:12px; /* small space between heading and form */
+  min-height:100vh; /* ensure full-height so centering works vertically */
+    background:linear-gradient(180deg,#f8fafc,#eef2ff);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    margin:0; color:#0f172a;
+}
+
+.login-card{
+    width:420px; background:#fff; padding:24px; border-radius:10px; box-shadow:0 6px 20px rgba(2,6,23,.08);
+}
+
+h1{margin:0; font-size:20px; text-align:center}
+form ul{list-style:none; padding:0; margin:0}
+/* constrain the form width so inputs line up nicely and are centered */
+form{width:420px}
+form li{margin-bottom:12px}
+label{display:block; font-size:13px; margin-bottom:6px}
+label{display:block; font-size:13px; margin-bottom:6px}
+/* make the remember checkbox and its label inline and centered */
+.remember-label{display:inline-flex; align-items:center; gap:8px; cursor:pointer; font-size:13px}
+.remember-label input[type="checkbox"]{width:16px; height:16px; margin:0}
+input[type=text], input[type=password]{width:100%; padding:10px; border:1px solid #e6eef8; border-radius:8px}
+input[type=checkbox]{transform:scale(1.05); margin-right:6px}
+button[type=submit]{width:100%; padding:10px; border-radius:8px; background:#0ea5a4; color:#fff; border:none; cursor:pointer}
+button[type=submit]:hover{opacity:0.95}
+
+.error{color:#b91c1c; font-style:italic}

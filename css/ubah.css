@@ -1,0 +1,17 @@
+.ubah-css-note{display:none}
+/*
+ * ubah.css
+ * Styling untuk halaman `ubah.php` (form edit mahasiswa).
+ *
+ * Penjelasan:
+ * - .form-wrapper meniru gaya .form-wrapper pada form tambah untuk konsistensi.
+ * - .current-img digunakan untuk menampilkan gambar yang sedang tersimpan (preview kecil).
+ * - Fokus pada presentasi, perubahan data tetap ditangani oleh fungsi PHP `ubah()`.
+ */
+body{font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; margin:20px; background:#f7fafc}
+.form-wrapper{max-width:720px; background:#fff; padding:18px; border-radius:10px; box-shadow:0 6px 20px rgba(2,6,23,.04); margin:auto}
+form ul{list-style:none; padding:0}
+label{display:block; margin-bottom:6px}
+input[type=text], input[type=file]{width:100%; padding:10px; border:1px solid #e6eef8; border-radius:8px}
+button{margin-top:8px; padding:10px 14px; background:#0ea5a4; color:#fff; border:none; border-radius:8px; cursor:pointer}
+.current-img{display:block; max-width:120px; margin-bottom:8px; border-radius:6px}

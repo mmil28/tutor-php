@@ -1,0 +1,15 @@
+.hapus-css-note{display:none}
+/*
+ * hapus.css
+ * Styling minimal untuk halaman `hapus.php` (biasanya hanya alert+redirect).
+ *
+ * Penjelasan:
+ * - File ini ditujukan hanya jika halaman menampilkan pesan sebelum redirect; kebanyakan
+ *   waktu `hapus.php` hanya meng-echo JavaScript alert dan redirect, sehingga CSS bersifat opsional.
+ * - .notice berguna jika Anda memutuskan menampilkan pesan HTML alih-alih alert JS.
+ */
+body{font-family: Arial, Helvetica, sans-serif; background:#fff; color:#111; margin:24px}
+.container{max-width:720px; margin:36px auto; text-align:center}
+.notice{background:#fff3f2; border:1px solid #ffd6d1; color:#b91c1c; padding:16px; border-radius:6px}
+
+a{color:#0ea5a4}

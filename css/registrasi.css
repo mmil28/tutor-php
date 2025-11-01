@@ -1,0 +1,16 @@
+/*
+ * registrasi.css
+ * Styling untuk form registrasi (`registrasi.php`).
+ *
+ * Keterangan:
+ * - .reg-card membungkus form agar terlihat seperti card; input dan tombol distandarkan.
+ * - Fokus pada aksesibilitas dan keterbacaan; tidak mengubah proses registrasi server-side.
+ */
+*{box-sizing:border-box}
+body{font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; background:#f8fafc; margin:24px;color:#0f172a}
+.reg-card{max-width:540px; margin:24px auto; background:#fff; padding:20px; border-radius:10px; box-shadow:0 6px 20px rgba(2,6,23,.06)}
+form ul{list-style:none; padding:0}
+label{display:block; margin-bottom:6px}
+input[type=text], input[type=password]{width:100%; padding:10px; border:1px solid #e6eef8; border-radius:8px}
+button{background:#2563eb; color:#fff; padding:10px 14px; border-radius:8px; border:none; cursor:pointer}
+button:hover{opacity:0.95}

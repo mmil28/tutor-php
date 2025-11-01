@@ -1,0 +1,6 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+tr:nth-child(even) {
+    background-color: #ddd;
+}
